@@ -11,19 +11,55 @@
    "patched": "\"kr-server-",
    "variants": [
     {
-     "name": "regex",
+     "id": "regex-v59-combined",
      "regex": true,
      "edits": [
       {
        "find": "(tw:\\{label:`Taiwan`,client:`tw`,timeZone:`Asia/Taipei`\\})(?!,\"kr-server-)",
-       "replace": "${1},\"kr-server-시엘\":{\"label\":\"한국 시엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-이스라펠\":{\"label\":\"한국 이스라펠\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-네자칸\":{\"label\":\"한국 네자칸\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-루드라\":{\"label\":\"한국 루드라\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-바이젤\":{\"label\":\"한국 바이젤\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-아스펠\":{\"label\":\"한국 아스펠\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-트리니엘\":{\"label\":\"한국 트리니엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-네몬\":{\"label\":\"한국 네몬\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-카이시넬\":{\"label\":\"한국 카이시넬\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-바바룽\":{\"label\":\"한국 바바룽\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-유스티엘\":{\"label\":\"한국 유스티엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-바카르마\":{\"label\":\"한국 바카르마\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-아리엘\":{\"label\":\"한국 아리엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-마르쿠탄\":{\"label\":\"한국 마르쿠탄\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-에레슈키갈\":{\"label\":\"한국 에레슈키갈\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-루미엘\":{\"label\":\"한국 루미엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-프레기온\":{\"label\":\"한국 프레기온\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-이스할겐\":{\"label\":\"한국 이스할겐\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-히타니에\":{\"label\":\"한국 히타니에\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-루터스\":{\"label\":\"한국 루터스\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-나니아\":{\"label\":\"한국 나니아\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-무닌\":{\"label\":\"한국 무닌\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-하달\":{\"label\":\"한국 하달\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-파프니르\":{\"label\":\"한국 파프니르\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-타하바타\":{\"label\":\"한국 타하바타\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-코치룽\":{\"label\":\"한국 코치룽\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-페르노스\":{\"label\":\"한국 페르노스\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-메스람타에다\":{\"label\":\"한국 메스람타에다\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-다미누\":{\"label\":\"한국 다미누\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-오다르\":{\"label\":\"한국 오다르\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-카사카\":{\"label\":\"한국 카사카\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-브리트라\":{\"label\":\"한국 브리트라\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-젠카카\":{\"label\":\"한국 젠카카\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-울고른\":{\"label\":\"한국 울고른\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-챈가룽\":{\"label\":\"한국 챈가룽\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-인드나흐\":{\"label\":\"한국 인드나흐\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-이슈타르\":{\"label\":\"한국 이슈타르\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-지켈\":{\"label\":\"한국 지켈\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-티아마트\":{\"label\":\"한국 티아마트\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-크로메데\":{\"label\":\"한국 크로메데\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-포에타\":{\"label\":\"한국 포에타\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-콰이링\":{\"label\":\"한국 콰이링\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-vaizel\":{\"label\":\"한국 바이젤 (이전 설정)\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1}}",
+       "replace": "${1},\"kr-server-시엘\":{\"label\":\"한국 시엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-이스라펠\":{\"label\":\"한국 이스라펠\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-네자칸\":{\"label\":\"한국 네자칸\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-루드라\":{\"label\":\"한국 루드라\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-바이젤\":{\"label\":\"한국 바이젤\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-아스펠\":{\"label\":\"한국 아스펠\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-트리니엘\":{\"label\":\"한국 트리니엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-네몬\":{\"label\":\"한국 네몬\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-카이시넬\":{\"label\":\"한국 카이시넬\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-바바룽\":{\"label\":\"한국 바바룽\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-유스티엘\":{\"label\":\"한국 유스티엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-바카르마\":{\"label\":\"한국 바카르마\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-아리엘\":{\"label\":\"한국 아리엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-마르쿠탄\":{\"label\":\"한국 마르쿠탄\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-에레슈키갈\":{\"label\":\"한국 에레슈키갈\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-루미엘\":{\"label\":\"한국 루미엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-프레기온\":{\"label\":\"한국 프레기온\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-이스할겐\":{\"label\":\"한국 이스할겐\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-히타니에\":{\"label\":\"한국 히타니에\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-루터스\":{\"label\":\"한국 루터스\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-나니아\":{\"label\":\"한국 나니아\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-무닌\":{\"label\":\"한국 무닌\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-하달\":{\"label\":\"한국 하달\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-파프니르\":{\"label\":\"한국 파프니르\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-타하바타\":{\"label\":\"한국 타하바타\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-코치룽\":{\"label\":\"한국 코치룽\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-페르노스\":{\"label\":\"한국 페르노스\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-메스람타에다\":{\"label\":\"한국 메스람타에다\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-다미누\":{\"label\":\"한국 다미누\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-오다르\":{\"label\":\"한국 오다르\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-카사카\":{\"label\":\"한국 카사카\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-브리트라\":{\"label\":\"한국 브리트라\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-젠카카\":{\"label\":\"한국 젠카카\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-울고른\":{\"label\":\"한국 울고른\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-챈가룽\":{\"label\":\"한국 챈가룽\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-인드나흐\":{\"label\":\"한국 인드나흐\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-이슈타르\":{\"label\":\"한국 이슈타르\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-지켈\":{\"label\":\"한국 지켈\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-티아마트\":{\"label\":\"한국 티아마트\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-크로메데\":{\"label\":\"한국 크로메데\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-포에타\":{\"label\":\"한국 포에타\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-콰이링\":{\"label\":\"한국 콰이링\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-vaizel\":{\"label\":\"한국 바이젤 (이전 설정)\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1}",
        "applied": "timeZone:`Asia/Taipei`\\},\"kr-server-",
        "count": 1
       },
       {
        "find": "function ([\\w$]+)\\(([\\w$]+),([\\w$]+)\\)\\{return ([\\w$]+)\\[([\\w$]+)\\[\\2\\]\\.client\\]\\[\\3\\]\\}",
-       "replace": "function ${1}(${2},${3}){let v=${4}[${5}[${2}].client][${3}],g=${5}[${2}].krGroup;if(g===void 0)return v;if(${3}===\"artifact-siege\"||${3}===\"guardian-lord-nahma\")return{...v,times:[[1320,1350,1380][g]]};if(${3}===\"siege-bosses\"||${3}===\"middle-siege-bosses\")return{...v,times:[]};if(${3}===\"watcher-kaira\")return{...v,times:[60,540,780,1260]};return v}",
-       "applied": "\\.krGroup;(?:if\\(g===void 0\\)return v;if\\([\\w$]+===\"artifact-siege\"|return g!==void 0&&\\[\"artifact-siege\")",
+       "replace": "function ${1}(${2},${3}){let v=${4}[${5}[${2}].client][${3}],g=${5}[${2}].krGroup;if(g===void 0&&${5}[${2}].client!==\"kr\")return v;if(${3}===\"artifact-siege\"||${3}===\"guardian-lord-nahma\")return{...v,times:g===void 0?[1320,1350,1380]:[[1320,1350,1380][g]]};if(${3}===\"siege-bosses\"||${3}===\"middle-siege-bosses\")return{...v,times:[]};if(${3}===\"watcher-kaira\")return{...v,times:[60,540,780,1260]};return v}",
+       "applied": "\\.krGroup;(?:if\\(g===void 0&&[\\w$]+\\[[\\w$]+\\]\\.client!==\"kr\"\\)return v;if\\([\\w$]+===\"artifact-siege\"|if\\(g===void 0\\)return v;if\\([\\w$]+===\"artifact-siege\"|return g!==void 0&&\\[\"artifact-siege\")",
+       "count": 1
+      },
+      {
+       "find": "(for\\(let\\{name:([\\w$]+),value:([\\w$]+)\\}of document\\.documentElement\\.attributes\\)([\\w$]+)\\.documentElement\\.setAttribute\\(\\2,\\3\\)(?:;\\4\\.documentElement\\.style\\.overflow=`hidden`)?)\\}",
+       "replace": "${1};${4}.documentElement.style.setProperty(`background`,`transparent`,`important`)}",
+       "applied": "\\.documentElement\\.style\\.setProperty\\(`background`,`transparent`,`important`\\)\\}",
+       "count": 1
+      },
+      {
+       "find": "([\\w$]+\\.body\\.style\\.cssText=`margin: 0; background: transparent);",
+       "replace": "${1} !important;",
+       "applied": "cssText=`margin: 0; background: transparent !important;",
+       "count": 1
+      },
+      {
+       "find": "(function [\\w$]+\\(\\)\\{return [\\w$]+\\(\\)\\?void 0:[\\w$]+\\.interactive\\?e\\.lockedHits\\?\\.\\(\\):void 0\\})(?!/\\*kr-lock\\*/)",
+       "replace": "${1}/*kr-lock*/",
+       "applied": "e\\.lockedHits\\?\\.\\(\\):void 0\\}/\\*kr-lock\\*/",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "regex",
+     "regex": true,
+     "edits": [
+      {
+       "find": "(tw:\\{label:`Taiwan`,client:`tw`,timeZone:`Asia/Taipei`\\})(?!,\"kr-server-)",
+       "replace": "${1},\"kr-server-시엘\":{\"label\":\"한국 시엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-이스라펠\":{\"label\":\"한국 이스라펠\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-네자칸\":{\"label\":\"한국 네자칸\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-루드라\":{\"label\":\"한국 루드라\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-바이젤\":{\"label\":\"한국 바이젤\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-아스펠\":{\"label\":\"한국 아스펠\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-트리니엘\":{\"label\":\"한국 트리니엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-네몬\":{\"label\":\"한국 네몬\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-카이시넬\":{\"label\":\"한국 카이시넬\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-바바룽\":{\"label\":\"한국 바바룽\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-유스티엘\":{\"label\":\"한국 유스티엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-바카르마\":{\"label\":\"한국 바카르마\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-아리엘\":{\"label\":\"한국 아리엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-마르쿠탄\":{\"label\":\"한국 마르쿠탄\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-에레슈키갈\":{\"label\":\"한국 에레슈키갈\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-루미엘\":{\"label\":\"한국 루미엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-프레기온\":{\"label\":\"한국 프레기온\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-이스할겐\":{\"label\":\"한국 이스할겐\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-히타니에\":{\"label\":\"한국 히타니에\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-루터스\":{\"label\":\"한국 루터스\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-나니아\":{\"label\":\"한국 나니아\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-무닌\":{\"label\":\"한국 무닌\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-하달\":{\"label\":\"한국 하달\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-파프니르\":{\"label\":\"한국 파프니르\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-타하바타\":{\"label\":\"한국 타하바타\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-코치룽\":{\"label\":\"한국 코치룽\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-페르노스\":{\"label\":\"한국 페르노스\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-메스람타에다\":{\"label\":\"한국 메스람타에다\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-다미누\":{\"label\":\"한국 다미누\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-오다르\":{\"label\":\"한국 오다르\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-카사카\":{\"label\":\"한국 카사카\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-브리트라\":{\"label\":\"한국 브리트라\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-젠카카\":{\"label\":\"한국 젠카카\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-울고른\":{\"label\":\"한국 울고른\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-챈가룽\":{\"label\":\"한국 챈가룽\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-인드나흐\":{\"label\":\"한국 인드나흐\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-이슈타르\":{\"label\":\"한국 이슈타르\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-지켈\":{\"label\":\"한국 지켈\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-티아마트\":{\"label\":\"한국 티아마트\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-크로메데\":{\"label\":\"한국 크로메데\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-포에타\":{\"label\":\"한국 포에타\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-콰이링\":{\"label\":\"한국 콰이링\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-vaizel\":{\"label\":\"한국 바이젤 (이전 설정)\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1}",
+       "applied": "timeZone:`Asia/Taipei`\\},\"kr-server-",
+       "count": 1
+      },
+      {
+       "find": "function ([\\w$]+)\\(([\\w$]+),([\\w$]+)\\)\\{return ([\\w$]+)\\[([\\w$]+)\\[\\2\\]\\.client\\]\\[\\3\\]\\}",
+       "replace": "function ${1}(${2},${3}){let v=${4}[${5}[${2}].client][${3}],g=${5}[${2}].krGroup;if(g===void 0&&${5}[${2}].client!==\"kr\")return v;if(${3}===\"artifact-siege\"||${3}===\"guardian-lord-nahma\")return{...v,times:g===void 0?[1320,1350,1380]:[[1320,1350,1380][g]]};if(${3}===\"siege-bosses\"||${3}===\"middle-siege-bosses\")return{...v,times:[]};if(${3}===\"watcher-kaira\")return{...v,times:[60,540,780,1260]};return v}",
+       "applied": "\\.krGroup;(?:if\\(g===void 0&&[\\w$]+\\[[\\w$]+\\]\\.client!==\"kr\"\\)return v;if\\([\\w$]+===\"artifact-siege\"|if\\(g===void 0\\)return v;if\\([\\w$]+===\"artifact-siege\"|return g!==void 0&&\\[\"artifact-siege\")",
        "count": 1
       }
      ]
@@ -33,12 +69,12 @@
      "edits": [
       {
        "find": "tw:{label:`Taiwan`,client:`tw`,timeZone:`Asia/Taipei`}",
-       "replace": "tw:{label:`Taiwan`,client:`tw`,timeZone:`Asia/Taipei`},\"kr-server-시엘\":{\"label\":\"한국 시엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-이스라펠\":{\"label\":\"한국 이스라펠\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-네자칸\":{\"label\":\"한국 네자칸\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-루드라\":{\"label\":\"한국 루드라\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-바이젤\":{\"label\":\"한국 바이젤\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-아스펠\":{\"label\":\"한국 아스펠\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-트리니엘\":{\"label\":\"한국 트리니엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-네몬\":{\"label\":\"한국 네몬\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-카이시넬\":{\"label\":\"한국 카이시넬\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-바바룽\":{\"label\":\"한국 바바룽\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-유스티엘\":{\"label\":\"한국 유스티엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-바카르마\":{\"label\":\"한국 바카르마\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-아리엘\":{\"label\":\"한국 아리엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-마르쿠탄\":{\"label\":\"한국 마르쿠탄\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-에레슈키갈\":{\"label\":\"한국 에레슈키갈\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-루미엘\":{\"label\":\"한국 루미엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-프레기온\":{\"label\":\"한국 프레기온\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-이스할겐\":{\"label\":\"한국 이스할겐\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-히타니에\":{\"label\":\"한국 히타니에\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-루터스\":{\"label\":\"한국 루터스\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-나니아\":{\"label\":\"한국 나니아\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-무닌\":{\"label\":\"한국 무닌\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-하달\":{\"label\":\"한국 하달\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-파프니르\":{\"label\":\"한국 파프니르\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-타하바타\":{\"label\":\"한국 타하바타\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-코치룽\":{\"label\":\"한국 코치룽\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-페르노스\":{\"label\":\"한국 페르노스\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-메스람타에다\":{\"label\":\"한국 메스람타에다\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-다미누\":{\"label\":\"한국 다미누\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-오다르\":{\"label\":\"한국 오다르\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-카사카\":{\"label\":\"한국 카사카\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-브리트라\":{\"label\":\"한국 브리트라\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-젠카카\":{\"label\":\"한국 젠카카\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-울고른\":{\"label\":\"한국 울고른\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-챈가룽\":{\"label\":\"한국 챈가룽\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-인드나흐\":{\"label\":\"한국 인드나흐\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-이슈타르\":{\"label\":\"한국 이슈타르\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-지켈\":{\"label\":\"한국 지켈\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-티아마트\":{\"label\":\"한국 티아마트\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-크로메데\":{\"label\":\"한국 크로메데\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-포에타\":{\"label\":\"한국 포에타\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-콰이링\":{\"label\":\"한국 콰이링\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-vaizel\":{\"label\":\"한국 바이젤 (이전 설정)\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1}}",
+       "replace": "tw:{label:`Taiwan`,client:`tw`,timeZone:`Asia/Taipei`},\"kr-server-시엘\":{\"label\":\"한국 시엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-이스라펠\":{\"label\":\"한국 이스라펠\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-네자칸\":{\"label\":\"한국 네자칸\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-루드라\":{\"label\":\"한국 루드라\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-바이젤\":{\"label\":\"한국 바이젤\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-아스펠\":{\"label\":\"한국 아스펠\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-트리니엘\":{\"label\":\"한국 트리니엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-네몬\":{\"label\":\"한국 네몬\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-카이시넬\":{\"label\":\"한국 카이시넬\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-바바룽\":{\"label\":\"한국 바바룽\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-유스티엘\":{\"label\":\"한국 유스티엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-바카르마\":{\"label\":\"한국 바카르마\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-아리엘\":{\"label\":\"한국 아리엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-마르쿠탄\":{\"label\":\"한국 마르쿠탄\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-에레슈키갈\":{\"label\":\"한국 에레슈키갈\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-루미엘\":{\"label\":\"한국 루미엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-프레기온\":{\"label\":\"한국 프레기온\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-이스할겐\":{\"label\":\"한국 이스할겐\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-히타니에\":{\"label\":\"한국 히타니에\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-루터스\":{\"label\":\"한국 루터스\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-나니아\":{\"label\":\"한국 나니아\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-무닌\":{\"label\":\"한국 무닌\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-하달\":{\"label\":\"한국 하달\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-파프니르\":{\"label\":\"한국 파프니르\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-타하바타\":{\"label\":\"한국 타하바타\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-코치룽\":{\"label\":\"한국 코치룽\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-페르노스\":{\"label\":\"한국 페르노스\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-메스람타에다\":{\"label\":\"한국 메스람타에다\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-다미누\":{\"label\":\"한국 다미누\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-오다르\":{\"label\":\"한국 오다르\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-카사카\":{\"label\":\"한국 카사카\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-브리트라\":{\"label\":\"한국 브리트라\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-젠카카\":{\"label\":\"한국 젠카카\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-울고른\":{\"label\":\"한국 울고른\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-챈가룽\":{\"label\":\"한국 챈가룽\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-인드나흐\":{\"label\":\"한국 인드나흐\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-이슈타르\":{\"label\":\"한국 이슈타르\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-지켈\":{\"label\":\"한국 지켈\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-티아마트\":{\"label\":\"한국 티아마트\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-크로메데\":{\"label\":\"한국 크로메데\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-포에타\":{\"label\":\"한국 포에타\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-콰이링\":{\"label\":\"한국 콰이링\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-vaizel\":{\"label\":\"한국 바이젤 (이전 설정)\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1}",
        "count": 1
       },
       {
        "find": "function f(t,n){return s[e[t].client][n]}",
-       "replace": "function f(t,n){let v=s[e[t].client][n],g=e[t].krGroup;if(g===void 0)return v;if(n===\"artifact-siege\"||n===\"guardian-lord-nahma\")return{...v,times:[[1320,1350,1380][g]]};if(n===\"siege-bosses\"||n===\"middle-siege-bosses\")return{...v,times:[]};if(n===\"watcher-kaira\")return{...v,times:[60,540,780,1260]};return v}",
+       "replace": "function f(t,n){let v=s[e[t].client][n],g=e[t].krGroup;if(g===void 0&&e[t].client!==\"kr\")return v;if(n===\"artifact-siege\"||n===\"guardian-lord-nahma\")return{...v,times:g===void 0?[1320,1350,1380]:[[1320,1350,1380][g]]};if(n===\"siege-bosses\"||n===\"middle-siege-bosses\")return{...v,times:[]};if(n===\"watcher-kaira\")return{...v,times:[60,540,780,1260]};return v}",
        "count": 1
       }
      ]
@@ -48,7 +84,8 @@
     "09263e562ae69ab3bb5460a34172c80298e5743afd853e459c3b96df5ec48754": "0.1.44",
     "caea7441f56578d97b65be214abde492d173151af74107cd6702b4d50f00d7b9": "0.1.46",
     "055acd05d6ed1f3016f8a8794fa7dcc11ba734a18852150dcdf717171ab08ec9": "0.1.48",
-    "5d6e90bed5a1bf69c22cb7f7a4c6b4470fa1033c4f967ad13a8dc668961af3c0": "0.1.56"
+    "5d6e90bed5a1bf69c22cb7f7a4c6b4470fa1033c4f967ad13a8dc668961af3c0": "0.1.56",
+    "f579e3f671f08af22ddd24bddcf9b28ea413520c540a077c514512b589309a15": "0.1.59"
    }
   },
   {
@@ -60,6 +97,18 @@
    ],
    "patched": "\"data-widget-unlock\"",
    "variants": [
+    {
+     "id": "regex-v59-native-lock",
+     "regex": true,
+     "edits": [
+      {
+       "find": "(lockedHits:\\(\\)=>)(?!/\\*kr-lock\\*/)",
+       "replace": "${1}/*kr-lock*/",
+       "applied": "lockedHits:\\(\\)=>/\\*kr-lock\\*/",
+       "count": 1
+      }
+     ]
+    },
     {
      "name": "regex",
      "regex": true,
@@ -287,7 +336,8 @@
     "ba771989ac82a336647582c9666124f293461161f8f355ecdef9320889a03051": "0.1.48",
     "696e7f267a81b42f3bc0d82082ad96ad90d129f3cb91782b6ba748dba79c7206": "0.1.51",
     "1853e0ccee0ef4648d1c1ec148b9366694ca852335994cc2e6bf8b3db4ef9212": "0.1.53",
-    "10e8b972b3c7789aa816d01fe737fa94a34552793bc9a9ca697b815705b8371f": "0.1.56"
+    "10e8b972b3c7789aa816d01fe737fa94a34552793bc9a9ca697b815705b8371f": "0.1.56",
+    "c9f64d8609ce10bbffcab01f0d475665026fd2e80827d1046d528b5cc646a50a": "0.1.59"
    }
   },
   {
@@ -300,6 +350,42 @@
    ],
    "patched": "krLocked",
    "variants": [
+    {
+     "id": "regex-v59-combined",
+     "regex": true,
+     "edits": [
+      {
+       "find": "(tw:\\{label:`Taiwan`,client:`tw`,timeZone:`Asia/Taipei`\\})(?!,\"kr-server-)",
+       "replace": "${1},\"kr-server-시엘\":{\"label\":\"한국 시엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-이스라펠\":{\"label\":\"한국 이스라펠\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-네자칸\":{\"label\":\"한국 네자칸\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-루드라\":{\"label\":\"한국 루드라\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-바이젤\":{\"label\":\"한국 바이젤\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-아스펠\":{\"label\":\"한국 아스펠\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-트리니엘\":{\"label\":\"한국 트리니엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-네몬\":{\"label\":\"한국 네몬\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-카이시넬\":{\"label\":\"한국 카이시넬\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-바바룽\":{\"label\":\"한국 바바룽\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-유스티엘\":{\"label\":\"한국 유스티엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-바카르마\":{\"label\":\"한국 바카르마\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-아리엘\":{\"label\":\"한국 아리엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-마르쿠탄\":{\"label\":\"한국 마르쿠탄\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-에레슈키갈\":{\"label\":\"한국 에레슈키갈\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-루미엘\":{\"label\":\"한국 루미엘\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-프레기온\":{\"label\":\"한국 프레기온\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-이스할겐\":{\"label\":\"한국 이스할겐\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-히타니에\":{\"label\":\"한국 히타니에\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-루터스\":{\"label\":\"한국 루터스\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-나니아\":{\"label\":\"한국 나니아\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-무닌\":{\"label\":\"한국 무닌\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-하달\":{\"label\":\"한국 하달\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-파프니르\":{\"label\":\"한국 파프니르\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-타하바타\":{\"label\":\"한국 타하바타\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-코치룽\":{\"label\":\"한국 코치룽\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-페르노스\":{\"label\":\"한국 페르노스\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-메스람타에다\":{\"label\":\"한국 메스람타에다\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-다미누\":{\"label\":\"한국 다미누\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-오다르\":{\"label\":\"한국 오다르\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-카사카\":{\"label\":\"한국 카사카\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-브리트라\":{\"label\":\"한국 브리트라\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-젠카카\":{\"label\":\"한국 젠카카\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-울고른\":{\"label\":\"한국 울고른\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-챈가룽\":{\"label\":\"한국 챈가룽\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-인드나흐\":{\"label\":\"한국 인드나흐\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-이슈타르\":{\"label\":\"한국 이슈타르\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1},\"kr-server-지켈\":{\"label\":\"한국 지켈\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-티아마트\":{\"label\":\"한국 티아마트\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-server-크로메데\":{\"label\":\"한국 크로메데\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-포에타\":{\"label\":\"한국 포에타\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":0},\"kr-server-콰이링\":{\"label\":\"한국 콰이링\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":2},\"kr-vaizel\":{\"label\":\"한국 바이젤 (이전 설정)\",\"client\":\"kr\",\"timeZone\":\"Asia/Seoul\",\"krGroup\":1}",
+       "applied": "timeZone:`Asia/Taipei`\\},\"kr-server-",
+       "count": 1
+      },
+      {
+       "find": "function ([\\w$]+)\\(([\\w$]+),([\\w$]+)\\)\\{return ([\\w$]+)\\[([\\w$]+)\\[\\2\\]\\.client\\]\\[\\3\\]\\}",
+       "replace": "function ${1}(${2},${3}){let v=${4}[${5}[${2}].client][${3}],g=${5}[${2}].krGroup;if(g===void 0&&${5}[${2}].client!==\"kr\")return v;if(${3}===\"artifact-siege\"||${3}===\"guardian-lord-nahma\")return{...v,times:g===void 0?[1320,1350,1380]:[[1320,1350,1380][g]]};if(${3}===\"siege-bosses\"||${3}===\"middle-siege-bosses\")return{...v,times:[]};if(${3}===\"watcher-kaira\")return{...v,times:[60,540,780,1260]};return v}",
+       "applied": "\\.krGroup;(?:if\\(g===void 0&&[\\w$]+\\[[\\w$]+\\]\\.client!==\"kr\"\\)return v;if\\([\\w$]+===\"artifact-siege\"|if\\(g===void 0\\)return v;if\\([\\w$]+===\"artifact-siege\"|return g!==void 0&&\\[\"artifact-siege\")",
+       "count": 1
+      },
+      {
+       "find": "(for\\(let\\{name:([\\w$]+),value:([\\w$]+)\\}of document\\.documentElement\\.attributes\\)([\\w$]+)\\.documentElement\\.setAttribute\\(\\2,\\3\\)(?:;\\4\\.documentElement\\.style\\.overflow=`hidden`)?)\\}",
+       "replace": "${1};${4}.documentElement.style.setProperty(`background`,`transparent`,`important`)}",
+       "applied": "\\.documentElement\\.style\\.setProperty\\(`background`,`transparent`,`important`\\)\\}",
+       "count": 1
+      },
+      {
+       "find": "([\\w$]+\\.body\\.style\\.cssText=`margin: 0; background: transparent);",
+       "replace": "${1} !important;",
+       "applied": "cssText=`margin: 0; background: transparent !important;",
+       "count": 1
+      },
+      {
+       "find": "(function [\\w$]+\\(\\)\\{return [\\w$]+\\(\\)\\?void 0:[\\w$]+\\.interactive\\?e\\.lockedHits\\?\\.\\(\\):void 0\\})(?!/\\*kr-lock\\*/)",
+       "replace": "${1}/*kr-lock*/",
+       "applied": "e\\.lockedHits\\?\\.\\(\\):void 0\\}/\\*kr-lock\\*/",
+       "count": 1
+      }
+     ]
+    },
     {
      "name": "regex",
      "regex": true,
@@ -469,7 +555,8 @@
     "682b4bac8aa601e190124f7e102aa5b8c1a016e77494541caa89565bca55aa67": "0.1.48",
     "96982928cc68eabfa5e8f07ef35a341633174e58e5cd474397dbfa1f341b04fe": "0.1.51",
     "97637870eb7d18879c51154c1edb6fb572975359a7fffcccf9c2d28f0540d92e": "0.1.53",
-    "18e69e74cd56a016eea2a81594093e8588d902535c8675a738e6bcff6ab40a76": "0.1.56"
+    "18e69e74cd56a016eea2a81594093e8588d902535c8675a738e6bcff6ab40a76": "0.1.56",
+    "f579e3f671f08af22ddd24bddcf9b28ea413520c540a077c514512b589309a15": "0.1.59"
    }
   },
   {
@@ -515,7 +602,8 @@
     "9ca4befa869df8a037649791daffae727ec1a17b8bc8fccae443e10faa0a9409": "0.1.48",
     "a11b4ab40d729316a8298d4071cb79bf72d23f1852151ca2f5c6b7fee569a775": "0.1.51",
     "995b741cde39350f894376cc3c20b41fb712a5207efe01ffef1db0e413c4b216": "0.1.53",
-    "c07ea77344817673967debc4a084b57b105c2cd2075076555bd4fee57e9b8b10": "0.1.56"
+    "c07ea77344817673967debc4a084b57b105c2cd2075076555bd4fee57e9b8b10": "0.1.56",
+    "416b2ef7011ad9800f4b0c0ff247a4ad638b05b02f7f4dd6a47f2f44d34bba77": "0.1.59"
    }
   },
   {
@@ -561,7 +649,8 @@
     "45e8a93cb42e15c84fa6c37c9317fd409438bef86aae1352d16688bba7a2e461": "0.1.48",
     "784cc268fa6c764ed9e3acf51cc6752bd05c86549e8e70c55c1d3c7888993ddb": "0.1.51",
     "50f641e8907bf0000b712f38da248469fa64a103b79168261ec9b489df148aef": "0.1.53",
-    "89194b3b77fa3117a2fa1bfadc7e0631470b9dfcb6e403de2379cfd252ce7aea": "0.1.56"
+    "89194b3b77fa3117a2fa1bfadc7e0631470b9dfcb6e403de2379cfd252ce7aea": "0.1.56",
+    "45882a36594773ad01a325e94d08875dd2eb51c30806b3468af79d65d603f58b": "0.1.59"
    }
   },
   {
@@ -595,7 +684,8 @@
     "69e57d2b322e946eeca1d9a1ab4f0c5840ba5d492837a10a408463696ff537ec": "0.1.48",
     "111264e2c71e982c86e7cdeb2548a3de039120b3561015a0e18921ee2817c061": "0.1.51",
     "f5931c956f6aeabbd7922ea91dcb8fe342788f6a4891733c4de7a4632b6405b6": "0.1.53",
-    "ea739868ffd40975fe3bf30f24920143f4195642884ed593ed83959d2735740c": "0.1.56"
+    "ea739868ffd40975fe3bf30f24920143f4195642884ed593ed83959d2735740c": "0.1.56",
+    "38a048fa2fbe5c653c5f56fddb852c4ca6745205292264e5ed6e3b19bf1053af": "0.1.59"
    }
   },
   {
@@ -629,7 +719,8 @@
     "fc0a9cda92b98a20a0a7ecc035f39e214bc2f25c4e587b5d111477589c095c17": "0.1.48",
     "7b1194b3b2f04d81bf535abf34fa6c4e3a2cfb3239965f979a5d610f8e7045a2": "0.1.51",
     "b73b6ecbc52f12b0064f17c1211c768a5b1622e5465a5bdeee3b18b5b130d02e": "0.1.53",
-    "cee8df24e015670c67e4ae9d8af900d5e71afcb0d7d3025ca3fc68cf3d43eb28": "0.1.56"
+    "cee8df24e015670c67e4ae9d8af900d5e71afcb0d7d3025ca3fc68cf3d43eb28": "0.1.56",
+    "588dfd17b202eb65aedb4ef2881e66d4c8e26d035574b7a5a372b370bcf73c73": "0.1.59"
    }
   },
   {
@@ -677,7 +768,8 @@
     "12c4125fd9df155cd6934ee4084ab5790508efd99f862874212791e578db72d3": "0.1.44",
     "1e2231fc610bdbeca80c74385685e3f4b0c3225e9b488a777abcfdb4e241baf8": "0.1.46",
     "061f2ee0f42a2dc553cc29392bde1609054b7eed45b889f10e990f27eb26e8a1": "0.1.41",
-    "f12e29a46d64dc698a66bb6bea1ac4eb5a0e523cec60ed75b183c119b9e3ca82": "0.1.39"
+    "f12e29a46d64dc698a66bb6bea1ac4eb5a0e523cec60ed75b183c119b9e3ca82": "0.1.39",
+    "98ab830fd51a63624e006fd1a83e37b92fc408e9c6fb536dcfda5561fa3ddc86": "0.1.59"
    }
   },
   {
@@ -701,9 +793,9 @@
     }
    ],
    "originals": {
-    "dfe10958fbe5374097afbbc86d009fbaf2e352c8091f22a2084a36ff405f1e4b": "0.1.56"
+    "dfe10958fbe5374097afbbc86d009fbaf2e352c8091f22a2084a36ff405f1e4b": "0.1.59"
    }
   }
  ],
- "revision": "10.1"
+ "revision": "10.4"
 }

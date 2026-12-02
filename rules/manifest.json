@@ -1,7 +1,22 @@
 {
- "revision": "10.1",
+ "revision": "10.4",
  "minPatcher": "10.0",
  "notes": [
+  {
+   "rev": "10.4",
+   "lines": [
+    "Questlog 0.1.59 지원",
+    "0.1.59는 미터기 잠금이 기본 기능으로 들어가 패치의 잠금 수정은 건너뜀"
+   ]
+  },
+  {
+   "rev": "10.3",
+   "lines": [
+    "11/25 서버 리매칭 반영 (예: 아리엘 23:00, 바이젤 22:30)",
+    "10.1 빈 화면 문제 수정, 서버 미선택 Korea도 새 시간으로 보정",
+    "콜아웃: 타데바 3넴 피자·빛/어둠 수정 + 무스펠 추가 (패처 rev10.3에서 자동 교체)"
+   ]
+  },
   {
    "rev": "10.1",
    "lines": [
@@ -121,8 +136,8 @@
   }
  ],
  "files": {
-  "patches.json": "37f9a7399925bd84c6a7f547a10fdd7fd7d261490f5cdcaa65f561be887a60de",
-  "renderer-patches.json": "d758bcf25729e8253936e20b27d5f1c26624724a784476b0e27db1f9d2bddd3f",
-  "callout-rules-tadeva.json": "52c7a8039ac957ed2ab57bcfbd39e3edcec15a66f3813d3ad289e710e5bd7004"
+  "patches.json": "78a0100b1af4c5e55354e0115078dd29fcef7657fd11c53cc3474d44d368dd5b",
+  "renderer-patches.json": "b0d607fc47cdd01364bb69a40e1c549f73b2a2e90a17d39420edce5b0d67a3e5",
+  "callout-rules-tadeva.json": "57e5e90040c6a4aed48eee9a1e92837c0568a43b3f6224bb7bfc974d149d5953"
  }
 }
