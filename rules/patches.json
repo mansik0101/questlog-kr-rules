@@ -1,7 +1,7 @@
 {
  "name": "퀘스트 로그 한섭 패치",
- "revision": "10.4",
- "updated": "2026-12-02",
+ "revision": "10.6",
+ "updated": "2026-12-16",
  "updateUrl": "",
  "originals": {
   "0.1.39": "89744492146c622e9f2d31b3d7ac00a30224add7175e8a7f5f14415e3f91f583",
@@ -13,12 +13,14 @@
   "0.1.51": "a784ff3a466cffe0192470547dab3ab8924026fdada3520c4de6a41d0c4f2909",
   "0.1.53": "92e763ca4521ffc1b509c4413ef1ac30953e7a235c5a755eb7390968edad2a1e",
   "0.1.56": "5ce8decaf7f1d55d8320e6eb9da6f173a3850a36d6bca82acc386e21da917c15",
-  "0.1.59": "83e0adea3b4f073c7a95fee95c961f416d236f32c02f6f3033e7c358ee77da5c"
+  "0.1.59": "83e0adea3b4f073c7a95fee95c961f416d236f32c02f6f3033e7c358ee77da5c",
+  "0.1.61": "0a716533c7bbc243f36933b59d4c60c468628dfaf31d38e0026125cfa6833b30",
+  "0.1.62": "0c922652d787b6f4ab9f850c35fcd35dfdb631257d85e05123573a07495bf5ed"
  },
  "rules": [
   {
    "id": "npc-appear-flags-u32",
-   "description": "NpcAppear_NT 플래그를 16비트 대신 32비트로 읽음",
+   "description": "NpcAppear_NT 플래그를 16비트 대신 32비트로 읽음 (Questlog 0.1.62부터 기본 반영)",
    "file": ".output/electron/workers/aion-2/combat.cjs",
    "find": "([\\w$]+=([\\w$]+)\\.vi32\\(\\),[\\w$]+=\\2\\.)u16(\\(\\);return\\{key:[\\w$]+,desc:[\\w$]+\\(\\2\\),state:[\\w$]+\\(\\2\\),abnormals:\\2\\.list\\([\\w$]+\\),moveState:)",
    "replace": "${1}u32${3}",
@@ -26,11 +28,12 @@
   },
   {
    "id": "equip-extra-bool",
-   "description": "장비 정보 끝(fxBit 앞)에서 불리언 하나를 추가로 읽음",
+   "description": "장비 정보 끝(fxBit 앞)에서 불리언 하나를 추가로 읽음 (Questlog 0.1.62부터 기본 반영 → 건너뜀)",
    "file": ".output/electron/workers/aion-2/combat.cjs",
    "find": "(override:([\\w$]+)\\.bool\\(\\),)(fxBit:\\2\\.vi32\\(\\))",
    "replace": "${1}unknownKrFlag:${2}.bool(),${3}",
-   "applied": "override:([\\w$]+)\\.bool\\(\\),unknownKrFlag:\\1\\.bool\\(\\),fxBit:\\1\\.vi32\\(\\)"
+   "applied": "override:([\\w$]+)\\.bool\\(\\),unknownKrFlag:\\1\\.bool\\(\\),fxBit:\\1\\.vi32\\(\\)",
+   "onlyIf": "override:[\\w$]+\\.bool\\(\\),(?:unknownKrFlag:[\\w$]+\\.bool\\(\\),)?fxBit:"
   },
   {
    "id": "party-confirmation-cache",
@@ -44,9 +47,9 @@
    "id": "party-confirmation-events",
    "description": "상태 갱신으로 파티원 확인 및 지역 이동 시 초기화",
    "file": ".output/electron/workers/aion-2/combat.cjs",
-   "find": "function ([\\w$]+)\\(([\\w$]+)\\)\\{switch\\(([\\w$]+)=void 0,\\2\\.type\\)\\{case[\"`]map[\"`]:([\\w$]+)\\.clear\\(\\)",
-   "replace": "function ${1}(${2}){krPartyNow=Math.max(krPartyNow,${2}.at??0);switch(${3}=void 0,${2}.type){case\"party-member-seen\":krPartySeen.set(${2}.id,${2}.at);for(let[id,at]of krPartySeen)if(krPartyNow-at>15000)krPartySeen.delete(id);break;case\"map\":krPartySeen.clear(),${4}.clear()",
-   "applied": "function [\\w$]+\\(([\\w$]+)\\)\\{krPartyNow=Math\\.max\\(krPartyNow,\\1\\.at\\?\\?0\\);switch\\([\\w$]+=void 0,\\1\\.type\\)\\{case[\"`]party-member-seen[\"`]:krPartySeen\\.set\\(\\1\\.id,\\1\\.at\\);for\\(let\\[id,at\\]of krPartySeen\\)if\\(krPartyNow-at>15000\\)krPartySeen\\.delete\\(id\\);break;case[\"`]map[\"`]:krPartySeen\\.clear\\(\\),[\\w$]+\\.clear\\(\\)"
+   "find": "function ([\\w$]+)\\(([\\w$]+)\\)\\{switch\\(([\\w$]+)=void 0,((?:\\2\\.type!==[\"`]spawn[\"`]&&\\([^;]*?\\),)?)\\2\\.type\\)\\{case[\"`]map[\"`]:([\\w$]+)\\.clear\\(\\)",
+   "replace": "function ${1}(${2}){krPartyNow=Math.max(krPartyNow,${2}.at??0);switch(${3}=void 0,${4}${2}.type){case\"party-member-seen\":krPartySeen.set(${2}.id,${2}.at);for(let[id,at]of krPartySeen)if(krPartyNow-at>15000)krPartySeen.delete(id);break;case\"map\":krPartySeen.clear(),${5}.clear()",
+   "applied": "function [\\w$]+\\(([\\w$]+)\\)\\{krPartyNow=Math\\.max\\(krPartyNow,\\1\\.at\\?\\?0\\);switch\\([\\w$]+=void 0,(?:[^;]*?,)?\\1\\.type\\)\\{case[\"`]party-member-seen[\"`]:krPartySeen\\.set\\(\\1\\.id,\\1\\.at\\);for\\(let\\[id,at\\]of krPartySeen\\)if\\(krPartyNow-at>15000\\)krPartySeen\\.delete\\(id\\);break;case[\"`]map[\"`]:krPartySeen\\.clear\\(\\),[\\w$]+\\.clear\\(\\)"
   },
   {
    "id": "party-confirmation-roster-reset",
@@ -179,8 +182,8 @@
    "description": "보이스 알림: 한국어 문장은 Windows 한국어 음성으로 읽기",
    "file": ".output/electron/main.cjs",
    "onlyIf": "type:[\"`]speak[\"`],id:",
-   "find": "return new Promise\\(\\(([\\w$]+),([\\w$]+)\\)=>\\{([\\w$]+)\\.set\\(([\\w$]+),\\{resolve:\\1,reject:\\2\\}\\),([\\w$]+)\\(\\)\\.postMessage\\(\\{type:[\"`]speak[\"`],id:\\4,text:([\\w$]+),speed:([\\w$]+)\\.voiceSpeed,volume:\\7\\.voiceVolume\\}\\)\\}\\)",
-   "replace": "return (/[가-힣]/.test(${6})&&globalThis.krSay?.(${6},${7}.voiceSpeed,${7}.voiceVolume))||new Promise((${1},${2})=>{${3}.set(${4},{resolve:${1},reject:${2}}),${5}().postMessage({type:\"speak\",id:${4},text:${6},speed:${7}.voiceSpeed,volume:${7}.voiceVolume})})",
+   "find": "return new Promise\\(\\(([\\w$]+),([\\w$]+)\\)=>\\{([\\w$]+)\\.set\\(([\\w$]+),\\{resolve:\\1,reject:\\2\\}\\),([\\w$]+)\\(\\)\\.postMessage\\(\\{type:[\"`]speak[\"`],id:\\4,text:([\\w$]+),speed:([\\w$]+)\\.voiceSpeed,((?:voice:\\7\\.voice,)?)volume:\\7\\.voiceVolume\\}\\)\\}\\)",
+   "replace": "return (/[가-힣]/.test(${6})&&globalThis.krSay?.(${6},${7}.voiceSpeed,${7}.voiceVolume))||new Promise((${1},${2})=>{${3}.set(${4},{resolve:${1},reject:${2}}),${5}().postMessage({type:\"speak\",id:${4},text:${6},speed:${7}.voiceSpeed,${8}volume:${7}.voiceVolume})})",
    "applied": "return \\(/\\[가-힣\\]/\\.test\\([\\w$]+\\)&&globalThis\\.krSay\\?\\.\\("
   },
   {
@@ -197,7 +200,7 @@
    "description": "보이스 알림: 한국어 문장은 영어 엔진 미리 만들기에서 제외",
    "file": ".output/electron/main.cjs",
    "onlyIf": "type:[\"`]speak[\"`],id:",
-   "find": "let ([\\w$]+)=([\\w$]+)\\.map\\(([\\w$]+)=>\\3\\.trim\\(\\)\\)\\.filter\\(Boolean\\);(\\1\\.length>0&&[\\w$]+\\(\\)\\.postMessage\\(\\{type:[\"`]prepare[\"`])",
+   "find": "let ([\\w$]+)=([\\w$]+)\\.map\\(([\\w$]+)=>\\3\\.trim\\(\\)\\)\\.filter\\(Boolean\\);(\\1\\.length>0&&[\\w$]+\\(\\)\\.postMessage\\(\\{type:[\"`]prepare[\"`]|if\\(\\1\\.length>0\\)\\{let\\{[^{}]*\\}=[\\w$.]+\\(\\);[\\w$]+\\(\\)\\.postMessage\\(\\{type:[\"`]prepare[\"`])",
    "replace": "let ${1}=${2}.map(${3}=>${3}.trim()).filter(Boolean).filter(${3}=>!(globalThis.krSay&&/[가-힣]/.test(${3})));${4}",
    "applied": "\\.filter\\(Boolean\\)\\.filter\\([\\w$]+=>!\\(globalThis\\.krSay&&/"
   },

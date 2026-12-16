@@ -1,7 +1,20 @@
 {
- "revision": "10.4",
+ "revision": "10.6",
  "minPatcher": "10.0",
  "notes": [
+  {
+   "rev": "10.6",
+   "lines": [
+    "Questlog 0.1.62 지원",
+    "0.1.62부터 한섭 장비·NPC 패킷 처리가 퀘로그 기본에 들어가 그 부분 수정은 건너뜀"
+   ]
+  },
+  {
+   "rev": "10.5",
+   "lines": [
+    "Questlog 0.1.61 지원 (보이스 음성 선택·파티 처리·큐브 지도 변경에 맞춤)"
+   ]
+  },
   {
    "rev": "10.4",
    "lines": [
@@ -136,8 +149,8 @@
   }
  ],
  "files": {
-  "patches.json": "78a0100b1af4c5e55354e0115078dd29fcef7657fd11c53cc3474d44d368dd5b",
-  "renderer-patches.json": "b0d607fc47cdd01364bb69a40e1c549f73b2a2e90a17d39420edce5b0d67a3e5",
+  "patches.json": "339b3052c6c5e5f7049ddc60530634f2298cf66f946797b908c257a560e1cd0c",
+  "renderer-patches.json": "c17866ac2d123e92b5a3b1071b8291eb306f7c44e98052eacd7cf289f4ef1de8",
   "callout-rules-tadeva.json": "57e5e90040c6a4aed48eee9a1e92837c0568a43b3f6224bb7bfc974d149d5953"
  }
 }
