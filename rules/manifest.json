@@ -1,7 +1,13 @@
 {
- "revision": "10.6",
+ "revision": "10.7",
  "minPatcher": "10.0",
  "notes": [
+  {
+   "rev": "10.7",
+   "lines": [
+    "Questlog 0.1.64 대응 (기존 한섭 패치 그대로 적용 확인)"
+   ]
+  },
   {
    "rev": "10.6",
    "lines": [
@@ -149,8 +155,8 @@
   }
  ],
  "files": {
-  "patches.json": "339b3052c6c5e5f7049ddc60530634f2298cf66f946797b908c257a560e1cd0c",
-  "renderer-patches.json": "c17866ac2d123e92b5a3b1071b8291eb306f7c44e98052eacd7cf289f4ef1de8",
+  "patches.json": "ed5fe22c1cec5cd8215941ae2f81e326edca2369082fda41b942d683bfd7c556",
+  "renderer-patches.json": "e8634dcc163a06a1db8f51497482f37815a5df96fc8fe3f8d794c835c7b7ede4",
   "callout-rules-tadeva.json": "57e5e90040c6a4aed48eee9a1e92837c0568a43b3f6224bb7bfc974d149d5953"
  }
 }

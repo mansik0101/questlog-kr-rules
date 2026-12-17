@@ -1,7 +1,7 @@
 {
  "name": "퀘스트 로그 한섭 패치",
- "revision": "10.6",
- "updated": "2026-12-16",
+ "revision": "10.7",
+ "updated": "2026-12-18",
  "updateUrl": "",
  "originals": {
   "0.1.39": "89744492146c622e9f2d31b3d7ac00a30224add7175e8a7f5f14415e3f91f583",
@@ -15,7 +15,8 @@
   "0.1.56": "5ce8decaf7f1d55d8320e6eb9da6f173a3850a36d6bca82acc386e21da917c15",
   "0.1.59": "83e0adea3b4f073c7a95fee95c961f416d236f32c02f6f3033e7c358ee77da5c",
   "0.1.61": "0a716533c7bbc243f36933b59d4c60c468628dfaf31d38e0026125cfa6833b30",
-  "0.1.62": "0c922652d787b6f4ab9f850c35fcd35dfdb631257d85e05123573a07495bf5ed"
+  "0.1.62": "0c922652d787b6f4ab9f850c35fcd35dfdb631257d85e05123573a07495bf5ed",
+  "0.1.64": "3a772dc4fb34432c2b3f5c95242301b329bbea430d85c5cba13dcd4576489120"
  },
  "rules": [
   {
