@@ -1,7 +1,7 @@
 {
  "name": "퀘스트 로그 한섭 패치",
- "revision": "10.7",
- "updated": "2026-12-18",
+ "revision": "10.8",
+ "updated": "2026-12-21",
  "updateUrl": "",
  "originals": {
   "0.1.39": "89744492146c622e9f2d31b3d7ac00a30224add7175e8a7f5f14415e3f91f583",
@@ -16,7 +16,8 @@
   "0.1.59": "83e0adea3b4f073c7a95fee95c961f416d236f32c02f6f3033e7c358ee77da5c",
   "0.1.61": "0a716533c7bbc243f36933b59d4c60c468628dfaf31d38e0026125cfa6833b30",
   "0.1.62": "0c922652d787b6f4ab9f850c35fcd35dfdb631257d85e05123573a07495bf5ed",
-  "0.1.64": "3a772dc4fb34432c2b3f5c95242301b329bbea430d85c5cba13dcd4576489120"
+  "0.1.64": "3a772dc4fb34432c2b3f5c95242301b329bbea430d85c5cba13dcd4576489120",
+  "0.1.65": "7dfbe846c36107edbcdfd6032bfade3a2a79b35a708330386e81e36da4ec35ed"
  },
  "rules": [
   {
@@ -40,7 +41,7 @@
    "id": "party-confirmation-cache",
    "description": "15초 만료 파티원 확인 캐시",
    "file": ".output/electron/workers/aion-2/combat.cjs",
-   "find": "(function [\\w$]+\\(([\\w$]+)\\)\\{)(let (?:[\\w$]+=(?:/\\* @__PURE__ \\*/ )?new Map,){8}[\\w$]+=(?:/\\* @__PURE__ \\*/ )?new Set,(?:[\\w$]+,)?[\\w$]+=\\2\\.selfName)",
+   "find": "(function [\\w$]+\\(([\\w$]+)\\)\\{)(let (?:[\\w$]+=(?:/\\* @__PURE__ \\*/ )?new Map,){8,9}(?:[\\w$]+=[\\w$]+\\([\\w$]+,[\\w$]+\\),)*[\\w$]+=(?:/\\* @__PURE__ \\*/ )?new Set,(?:[\\w$]+,)?[\\w$]+=\\2\\.selfName)",
    "replace": "${1}let krPartySeen=new Map,krPartyNow=0,krRosterIds=new Set;function krRecent(id){return krPartySeen.has(id)&&krPartyNow-krPartySeen.get(id)<=15000}${3}",
    "applied": "function [\\w$]+\\([\\w$]+\\)\\{let krPartySeen=(?:/\\* @__PURE__ \\*/ )?new Map,krPartyNow=0,krRosterIds=(?:/\\* @__PURE__ \\*/ )?new Set;function krRecent\\(id\\)\\{return krPartySeen\\.has\\(id\\)&&krPartyNow-krPartySeen\\.get\\(id\\)<=15000\\}let [\\w$]+=(?:/\\* @__PURE__ \\*/ )?new Map,"
   },
@@ -48,9 +49,9 @@
    "id": "party-confirmation-events",
    "description": "상태 갱신으로 파티원 확인 및 지역 이동 시 초기화",
    "file": ".output/electron/workers/aion-2/combat.cjs",
-   "find": "function ([\\w$]+)\\(([\\w$]+)\\)\\{switch\\(([\\w$]+)=void 0,((?:\\2\\.type!==[\"`]spawn[\"`]&&\\([^;]*?\\),)?)\\2\\.type\\)\\{case[\"`]map[\"`]:([\\w$]+)\\.clear\\(\\)",
-   "replace": "function ${1}(${2}){krPartyNow=Math.max(krPartyNow,${2}.at??0);switch(${3}=void 0,${4}${2}.type){case\"party-member-seen\":krPartySeen.set(${2}.id,${2}.at);for(let[id,at]of krPartySeen)if(krPartyNow-at>15000)krPartySeen.delete(id);break;case\"map\":krPartySeen.clear(),${5}.clear()",
-   "applied": "function [\\w$]+\\(([\\w$]+)\\)\\{krPartyNow=Math\\.max\\(krPartyNow,\\1\\.at\\?\\?0\\);switch\\([\\w$]+=void 0,(?:[^;]*?,)?\\1\\.type\\)\\{case[\"`]party-member-seen[\"`]:krPartySeen\\.set\\(\\1\\.id,\\1\\.at\\);for\\(let\\[id,at\\]of krPartySeen\\)if\\(krPartyNow-at>15000\\)krPartySeen\\.delete\\(id\\);break;case[\"`]map[\"`]:krPartySeen\\.clear\\(\\),[\\w$]+\\.clear\\(\\)"
+   "find": "function ([\\w$]+)\\(([\\w$]+)\\)\\{((?:switch\\([\\w$]+=void 0,(?:\\2\\.type!==[\"`]spawn[\"`]&&\\([^;]*?\\),)?)|(?:if\\([\\w$]+=void 0,\\2\\.type!==[\"`]spawn[\"`]&&[^{}]*\\{[^{}]*\\}switch\\())\\2\\.type\\)\\{case[\"`]map[\"`]:([\\w$]+)\\.clear\\(\\)",
+   "replace": "function ${1}(${2}){krPartyNow=Math.max(krPartyNow,${2}.at??0);${3}${2}.type){case\"party-member-seen\":krPartySeen.set(${2}.id,${2}.at);for(let[id,at]of krPartySeen)if(krPartyNow-at>15000)krPartySeen.delete(id);break;case\"map\":krPartySeen.clear(),${4}.clear()",
+   "applied": "function [\\w$]+\\(([\\w$]+)\\)\\{krPartyNow=Math\\.max\\(krPartyNow,\\1\\.at\\?\\?0\\);(?:switch\\([\\w$]+=void 0,(?:[^;]*?,)?|if\\([\\w$]+=void 0,[^{}]*\\{[^{}]*\\}switch\\()\\1\\.type\\)\\{case[\"`]party-member-seen[\"`]:krPartySeen\\.set\\(\\1\\.id,\\1\\.at\\);for\\(let\\[id,at\\]of krPartySeen\\)if\\(krPartyNow-at>15000\\)krPartySeen\\.delete\\(id\\);break;case[\"`]map[\"`]:krPartySeen\\.clear\\(\\),[\\w$]+\\.clear\\(\\)"
   },
   {
    "id": "party-confirmation-roster-reset",
@@ -74,7 +75,17 @@
    "file": ".output/electron/workers/aion-2/combat.cjs",
    "find": "([\\w$]+)\\.get\\(([\\w$]+)\\);return \\2===([\\w$]+)\\|\\|([\\w$]+)!==void 0&&([\\w$]+)\\.has\\(([\\w$]+)\\(\\4\\)\\)\\},get self\\(\\)",
    "replace": "${1}.get(${2});return ${2}===${3}||${4}!==void 0&&(${5}.has(${6}(${4}))||krRosterIds.has(${4}.id)||krRecent(${4}.id))},isPartyMemberId:id=>krRecent(id)||krRosterIds.has(id)||[...${1}].some(([entity,p])=>p.id===id&&(entity===${3}||${5}.has(${6}(p)))),get self()",
-   "applied": "return ([\\w$]+)===([\\w$]+)\\|\\|([\\w$]+)!==void 0&&\\(([\\w$]+)\\.has\\(([\\w$]+)\\(\\3\\)\\)\\|\\|krRosterIds\\.has\\(\\3\\.id\\)\\|\\|krRecent\\(\\3\\.id\\)\\)\\},isPartyMemberId:id=>krRecent\\(id\\)\\|\\|krRosterIds\\.has\\(id\\)\\|\\|\\[\\.\\.\\.[\\w$]+\\]\\.some\\(\\(\\[entity,p\\]\\)=>p\\.id===id&&\\(entity===\\2\\|\\|\\4\\.has\\(\\5\\(p\\)\\)\\)\\),get self\\(\\)"
+   "applied": "return ([\\w$]+)===([\\w$]+)\\|\\|([\\w$]+)!==void 0&&\\(([\\w$]+)\\.has\\(([\\w$]+)\\(\\3\\)\\)\\|\\|krRosterIds\\.has\\(\\3\\.id\\)\\|\\|krRecent\\(\\3\\.id\\)\\)\\},isPartyMemberId:id=>krRecent\\(id\\)\\|\\|krRosterIds\\.has\\(id\\)\\|\\|\\[\\.\\.\\.[\\w$]+\\]\\.some\\(\\(\\[entity,p\\]\\)=>p\\.id===id&&\\(entity===\\2\\|\\|\\4\\.has\\(\\5\\(p\\)\\)\\)\\),get self\\(\\)",
+   "onlyIf": "inParty:[\\w$]+=>\\{let [\\w$]+=[\\w$]+\\([\\w$]+\\),[\\w$]+="
+  },
+  {
+   "id": "party-membership-recovery-v65",
+   "description": "캐릭터 ID로 누락된 파티원 집계 복구 (0.1.65+)",
+   "file": ".output/electron/workers/aion-2/combat.cjs",
+   "find": "if\\(([\\w$]+)===([\\w$]+)\\|\\|([\\w$]+)\\.size===0\\)return \\1===\\2;let ([\\w$]+)=([\\w$]+)\\.get\\(\\1\\);return \\4!==void 0&&\\3\\.has\\(([\\w$]+)\\(\\4\\)\\)\\},get self\\(\\)",
+   "replace": "if(${1}===${2})return!0;let ${4}=${5}.get(${1});if(${4}!==void 0&&(krRosterIds.has(${4}.id)||krRecent(${4}.id)))return!0;if(${3}.size===0)return!1;return ${4}!==void 0&&${3}.has(${6}(${4}))},isPartyMemberId:id=>krRecent(id)||krRosterIds.has(id)||[...${5}].some(([entity,p])=>p.id===id&&(entity===${2}||${3}.has(${6}(p)))),get self()",
+   "applied": "if\\([\\w$]+===[\\w$]+\\)return!0;let ([\\w$]+)=[\\w$]+\\.get\\([\\w$]+\\);if\\(\\1!==void 0&&\\(krRosterIds\\.has\\(\\1\\.id\\)\\|\\|krRecent\\(\\1\\.id\\)\\)\\)return!0;if\\([\\w$]+\\.size===0\\)return!1;.{0,120}\\},isPartyMemberId:id=>krRecent\\(id\\)",
+   "onlyIf": "inParty:[\\w$]+=>\\{let [\\w$]+=[\\w$]+\\([\\w$]+\\);if\\("
   },
   {
    "id": "party-status-confirmation",

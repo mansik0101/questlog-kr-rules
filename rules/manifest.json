@@ -1,7 +1,15 @@
 {
- "revision": "10.7",
+ "revision": "10.8",
  "minPatcher": "10.0",
  "notes": [
+  {
+   "rev": "10.8",
+   "lines": [
+    "Questlog 0.1.65 대응",
+    "파티원 인식 패치를 0.1.65 구조에 맞게 수정",
+    "히든큐브 거리·방향 표시를 0.1.65 화면에 맞게 수정"
+   ]
+  },
   {
    "rev": "10.7",
    "lines": [
@@ -155,8 +163,8 @@
   }
  ],
  "files": {
-  "patches.json": "ed5fe22c1cec5cd8215941ae2f81e326edca2369082fda41b942d683bfd7c556",
-  "renderer-patches.json": "e8634dcc163a06a1db8f51497482f37815a5df96fc8fe3f8d794c835c7b7ede4",
+  "patches.json": "4159e1bca8fb928f09335109a123115975d5cfbe9499d6a9401b8cf7c3e0c720",
+  "renderer-patches.json": "571e89fc355890063f831596ed7b39bde156f76c796bb63c0227aac26e3d36e6",
   "callout-rules-tadeva.json": "57e5e90040c6a4aed48eee9a1e92837c0568a43b3f6224bb7bfc974d149d5953"
  }
 }

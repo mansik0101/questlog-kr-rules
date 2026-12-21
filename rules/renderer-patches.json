@@ -88,7 +88,8 @@
     "f579e3f671f08af22ddd24bddcf9b28ea413520c540a077c514512b589309a15": "0.1.59",
     "55c7632e73c0aec11c85da08227053cb6dee89a70087db3c05df95460bd10272": "0.1.61",
     "fdfff84b242e1f63d8f64df7ae3fd6629d28b9f13cd37d51bb1c42d76fbc74cd": "0.1.62",
-    "4931f327b1bddc07f6b3330b4a39280fbcac952fe760eb3aa2b46109cfd1cd5c": "0.1.64"
+    "4931f327b1bddc07f6b3330b4a39280fbcac952fe760eb3aa2b46109cfd1cd5c": "0.1.64",
+    "745e9600143335f098803c54e3978054c846336c54048f7feb3fba4850a9474f": "0.1.65"
    }
   },
   {
@@ -343,7 +344,8 @@
     "c9f64d8609ce10bbffcab01f0d475665026fd2e80827d1046d528b5cc646a50a": "0.1.59",
     "679a91d5d3a3b1e135bd3988c4908d68418599fafacde10ce4cac5feebbb4764": "0.1.61",
     "7f0eb6790e5f5a627a74f1a9e4788115c379ce9cf7ebf60c3c35c30fa2db5a8c": "0.1.62",
-    "06a302601d98e6dc1f63e370c8f86f92723e28bfdeb690c3bf439de2383ebbc8": "0.1.64"
+    "06a302601d98e6dc1f63e370c8f86f92723e28bfdeb690c3bf439de2383ebbc8": "0.1.64",
+    "18ddcf938b46ede74bd2bc80320701a4259f2f58d89d236db19163592f0df07f": "0.1.65"
    }
   },
   {
@@ -565,7 +567,8 @@
     "f579e3f671f08af22ddd24bddcf9b28ea413520c540a077c514512b589309a15": "0.1.59",
     "55c7632e73c0aec11c85da08227053cb6dee89a70087db3c05df95460bd10272": "0.1.61",
     "fdfff84b242e1f63d8f64df7ae3fd6629d28b9f13cd37d51bb1c42d76fbc74cd": "0.1.62",
-    "4931f327b1bddc07f6b3330b4a39280fbcac952fe760eb3aa2b46109cfd1cd5c": "0.1.64"
+    "4931f327b1bddc07f6b3330b4a39280fbcac952fe760eb3aa2b46109cfd1cd5c": "0.1.64",
+    "745e9600143335f098803c54e3978054c846336c54048f7feb3fba4850a9474f": "0.1.65"
    }
   },
   {
@@ -583,7 +586,7 @@
      "edits": [
       {
        "count": 1,
-       "find": "(([\\w$]+)\\(`span`,\\{class:[\\w$]+\\(\\[`truncate text-\\[15px\\] font-bold`,([\\w$]+)\\.taken&&`text-dark line-through decoration-1`\\]\\)\\},([\\w$]+)\\([\\w$]+\\.\\$t\\(\\3\\.taken\\?`a2desktop\\.hiddenCubeTaken`:\\3\\.spawned\\?`a2desktop\\.hiddenCubeSpawned`:`a2desktop\\.hiddenCubeNearby`\\)\\),3\\))(?!,[\\w$]+\\(`span`,\\{\"data-kr-cube\")",
+       "find": "(([\\w$]+)\\(`span`,\\{class:[\\w$]+\\(\\[`(?:truncate text-\\[15px\\] font-bold|text-scaled-\\[15px\\] truncate font-bold)`,([\\w$]+)\\.taken&&`text-dark line-through decoration-1`\\]\\)\\},([\\w$]+)\\([\\w$]+\\.\\$t\\(\\3\\.taken\\?`a2desktop\\.hiddenCubeTaken`:\\3\\.spawned\\?`a2desktop\\.hiddenCubeSpawned`:`a2desktop\\.hiddenCubeNearby`\\)\\),3\\))(?!,[\\w$]+\\(`span`,\\{\"data-kr-cube\")",
        "replace": "${1},${2}(`span`,{\"data-kr-cube\":``,style:{display:`flex`,alignItems:`center`,gap:`8px`,marginTop:`3px`}},((c,h,t)=>{if(c.taken||c.distance==null||c.krBearing==null)return null;const b=(c.krBearing+360)%360,rel=c.krHeading!=null?(b-c.krHeading+720)%360:null,k8=a=>Math.round(a/45)&7,dirs=[`북`,`북동`,`동`,`남동`,`남`,`남서`,`서`,`북서`],w=[`정면`,`오른쪽 앞`,`오른쪽`,`오른쪽 뒤`,`뒤`,`왼쪽 뒤`,`왼쪽`,`왼쪽 앞`],col=c.distance<=15?`#73D3B4`:c.distance<=40?`#F2C14E`:`#9EC1FF`,rot=rel!=null?rel:b,sub=(rel!=null?w[k8(rel)]+` · `:`북쪽 기준 · `)+dirs[k8(b)]+(c.rise!=null&&Math.abs(c.rise)>=3?` · `+(c.rise>0?`▲`:`▼`)+Math.abs(c.rise)+`m`:``);return[h(`svg`,{viewBox:`0 0 24 24`,width:`30`,height:`30`,style:{transform:`rotate($${rot}deg)`,transition:`transform .35s ease-out`,flex:`none`,color:col,filter:`drop-shadow(0 1px 2px rgb(0 0 0/.7))`}},[h(`path`,{d:`M12 1.5 20.5 11.5H15V22.5H9V11.5H3.5Z`,fill:`currentColor`})]),h(`span`,{style:{display:`flex`,flexDirection:`column`,lineHeight:`1.1`,minWidth:`0`}},[h(`span`,{style:{color:col,fontSize:`20px`,fontWeight:`800`}},t(c.distance+`m`)),h(`span`,{style:{fontSize:`11.5px`,opacity:`.85`,whiteSpace:`nowrap`}},t(sub))])]})(${3},${2},${4}))",
        "applied": "\"data-kr-cube\":``,style:\\{display:`flex`"
       }
@@ -595,7 +598,7 @@
      "edits": [
       {
        "count": 1,
-       "find": "(([\\w$]+)\\(`span`,\\{class:[\\w$]+\\(\\[`truncate text-\\[15px\\] font-bold`,([\\w$]+)\\.taken&&`text-dark line-through decoration-1`\\]\\)\\},([\\w$]+)\\([\\w$]+\\.\\$t\\(\\3\\.taken\\?`a2desktop\\.hiddenCubeTaken`:\\3\\.spawned\\?`a2desktop\\.hiddenCubeSpawned`:`a2desktop\\.hiddenCubeNearby`\\)\\),3\\))(?!,[\\w$]+\\(`span`,\\{\"data-kr-cube\")",
+       "find": "(([\\w$]+)\\(`span`,\\{class:[\\w$]+\\(\\[`(?:truncate text-\\[15px\\] font-bold|text-scaled-\\[15px\\] truncate font-bold)`,([\\w$]+)\\.taken&&`text-dark line-through decoration-1`\\]\\)\\},([\\w$]+)\\([\\w$]+\\.\\$t\\(\\3\\.taken\\?`a2desktop\\.hiddenCubeTaken`:\\3\\.spawned\\?`a2desktop\\.hiddenCubeSpawned`:`a2desktop\\.hiddenCubeNearby`\\)\\),3\\))(?!,[\\w$]+\\(`span`,\\{\"data-kr-cube\")",
        "replace": "${1},${2}(`span`,{\"data-kr-cube\":``,class:`truncate text-[12px] font-semibold text-accent`},${4}(((c)=>{if(c.taken||c.distance==null||c.krBearing==null)return``;const b=(c.krBearing+360)%360,dirs=[`북`,`북동`,`동`,`남동`,`남`,`남서`,`서`,`북서`];let s=`$${c.distance}m · $${dirs[Math.round(b/45)&7]}쪽`;if(c.krHeading!=null){const r=(b-c.krHeading+720)%360,k=Math.round(r/45)&7,ar=[`↑`,`↗`,`→`,`↘`,`↓`,`↙`,`←`,`↖`],w=[`앞`,`오른쪽 앞`,`오른쪽`,`오른쪽 뒤`,`뒤`,`왼쪽 뒤`,`왼쪽`,`왼쪽 앞`];s+=` · $${ar[k]} $${w[k]}`}if(c.rise!=null&&Math.abs(c.rise)>=3)s+=` · $${c.rise>0?`위`:`아래`} $${Math.abs(c.rise)}m`;return s})(${3})),1)",
        "applied": "\"data-kr-cube\":``,class:`truncate text-\\[12px\\] font-semibold text-accent`"
       }
@@ -615,7 +618,8 @@
     "416b2ef7011ad9800f4b0c0ff247a4ad638b05b02f7f4dd6a47f2f44d34bba77": "0.1.59",
     "b111995de5627c7dee1e9160827ae81c86248d7c320a5b5566233214b60dca8c": "0.1.61",
     "4cb00cc9eeb5e1e542bdfde3b03e73b5fc7a0dcf158e60f16a65dc4ea44b97fa": "0.1.62",
-    "49ccb6e9b8e07ede811ef33c1e0aa9b126c3e0e640517b903ca517f5bac5bba1": "0.1.64"
+    "49ccb6e9b8e07ede811ef33c1e0aa9b126c3e0e640517b903ca517f5bac5bba1": "0.1.64",
+    "f31092e813321cb7fd58bf685e9bf5a602088222be61af30102476e4790d36d7": "0.1.65"
    }
   },
   {
@@ -665,7 +669,8 @@
     "45882a36594773ad01a325e94d08875dd2eb51c30806b3468af79d65d603f58b": "0.1.59",
     "af17a2d0767c2bf4f50d87d680b8945a020bb0bb7a95552cb61f33191e24b2be": "0.1.61",
     "0dddb7012d96730e577c86701f7ef9c1c912b0cbd606be15418d3ea8b6ada32e": "0.1.62",
-    "8a33e4ff1e80d7993356d5e47cf92db3253c303044d41c8271907d56dbafd17f": "0.1.64"
+    "8a33e4ff1e80d7993356d5e47cf92db3253c303044d41c8271907d56dbafd17f": "0.1.64",
+    "3c696998985f1e07cac4112f1c85f34669a805322c6f65b374600fd46cadea6e": "0.1.65"
    }
   },
   {
@@ -703,7 +708,8 @@
     "38a048fa2fbe5c653c5f56fddb852c4ca6745205292264e5ed6e3b19bf1053af": "0.1.59",
     "53005509f492089e119500e024880600122d8887b4d51b7aacdf96f8d74df81e": "0.1.61",
     "8a7341aa76eff88593990e77e8a5dd2a421d423b730b1755e917e5e2a9918997": "0.1.62",
-    "01eb7d5c125809ec718181f39c9afed4abfd67d290470fda45a3ffd32980c710": "0.1.64"
+    "01eb7d5c125809ec718181f39c9afed4abfd67d290470fda45a3ffd32980c710": "0.1.64",
+    "17735616027c79cd0d25f971741f1e605feb5079356de4d45675b74a0a28b132": "0.1.65"
    }
   },
   {
@@ -741,7 +747,8 @@
     "588dfd17b202eb65aedb4ef2881e66d4c8e26d035574b7a5a372b370bcf73c73": "0.1.59",
     "fbcbd25a2c7724cab265a34b941e424b7bcc087a08b607c8da3f43f60c05c465": "0.1.61",
     "d9a880809a12feb2415cb2b377219cfde3cab8a590b28a280c8c131aafcedb66": "0.1.62",
-    "688841ba7b4ce4ad1a4fb5f0417bcfa0165a2efc7051339e3fb9ea247b1fa7ff": "0.1.64"
+    "688841ba7b4ce4ad1a4fb5f0417bcfa0165a2efc7051339e3fb9ea247b1fa7ff": "0.1.64",
+    "4bef470daceecf5d2e96a708b9be57f546ff79cd9302b3c2fe0a2ab86c995aa8": "0.1.65"
    }
   },
   {
@@ -793,7 +800,8 @@
     "98ab830fd51a63624e006fd1a83e37b92fc408e9c6fb536dcfda5561fa3ddc86": "0.1.59",
     "cea47c6698fc4245fe38e601b38abf3675ffae5af8b767ecf759b7bcdaee983f": "0.1.61",
     "f1b960bc5d32ac5947ccde3903b27f7736c36f525b4d6ef5ca2f26b28964952d": "0.1.62",
-    "5fb8940d8e761117d16a0eab7f426e6bbca7f020adde981a8aad36966a213683": "0.1.64"
+    "5fb8940d8e761117d16a0eab7f426e6bbca7f020adde981a8aad36966a213683": "0.1.64",
+    "560bdfb352bffd6000cae8c9a09e74eaad7c2b548256d831aa92ff91ec5d1beb": "0.1.65"
    }
   },
   {
@@ -818,9 +826,10 @@
    ],
    "originals": {
     "dfe10958fbe5374097afbbc86d009fbaf2e352c8091f22a2084a36ff405f1e4b": "0.1.59",
-    "a033736441deb98e4eacf1064b46e1d41ea285492028678c9caa3afa7cfa82f0": "0.1.64"
+    "a033736441deb98e4eacf1064b46e1d41ea285492028678c9caa3afa7cfa82f0": "0.1.65"
    }
   }
  ],
- "revision": "10.7"
+ "revision": "10.8",
+ "updated": "2026-12-21"
 }
