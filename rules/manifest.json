@@ -1,7 +1,20 @@
 {
- "revision": "10.8",
+ "revision": "11.0",
  "minPatcher": "10.0",
  "notes": [
+  {
+   "rev": "11.0",
+   "lines": [
+    "12/23 4차 서버 매칭 반영: A그룹 21:20 · B그룹 21:40 · C그룹 22:00 (아티팩트 수·토, 나흐마 금·일)",
+    "아리엘·바이젤은 A그룹 (21:20)"
+   ]
+  },
+  {
+   "rev": "10.9",
+   "lines": [
+    "무스펠 신호등: 폭발마다 내 줄 구슬을 바꿔야 하면 \"변경\", 이미 맞으면 \"유지\"를 음성으로 안내"
+   ]
+  },
   {
    "rev": "10.8",
    "lines": [
@@ -163,8 +176,8 @@
   }
  ],
  "files": {
-  "patches.json": "4159e1bca8fb928f09335109a123115975d5cfbe9499d6a9401b8cf7c3e0c720",
-  "renderer-patches.json": "571e89fc355890063f831596ed7b39bde156f76c796bb63c0227aac26e3d36e6",
-  "callout-rules-tadeva.json": "57e5e90040c6a4aed48eee9a1e92837c0568a43b3f6224bb7bfc974d149d5953"
+  "patches.json": "4e9efe81db0e505edf1fb71473e6ab3f18b2817941383a2f20eca353d3d19fe7",
+  "renderer-patches.json": "36f3a7692c1f5ecd9863ad85c4a360ccb05ac4fef295a6e6e976a7f50afd6824",
+  "callout-rules-tadeva.json": "59f04df43e496ef8a6175747a0e1d58ab0d66a4f6de3fb2252c5669b74af304e"
  }
 }
