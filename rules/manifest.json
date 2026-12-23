@@ -1,7 +1,13 @@
 {
- "revision": "11.0",
+ "revision": "11.1",
  "minPatcher": "10.0",
  "notes": [
+  {
+   "rev": "11.1",
+   "lines": [
+    "퀘로그 0.1.62 이후 원본 app.asar 백업이 안 만들어지던 문제 수정 (규칙 갱신 시 \"검증된 원본 백업이 없고\" 오류 원인)"
+   ]
+  },
   {
    "rev": "11.0",
    "lines": [
@@ -176,8 +182,8 @@
   }
  ],
  "files": {
-  "patches.json": "4e9efe81db0e505edf1fb71473e6ab3f18b2817941383a2f20eca353d3d19fe7",
-  "renderer-patches.json": "36f3a7692c1f5ecd9863ad85c4a360ccb05ac4fef295a6e6e976a7f50afd6824",
+  "patches.json": "bcb75e13a3d2b6b1ed344791cb4be2622aebf61984e2e2c590b8ca87bb45f0b3",
+  "renderer-patches.json": "b0bb366682b1d5ffaf8b2d364c8f68879629f916e70ccdd5551b1f6b1694f782",
   "callout-rules-tadeva.json": "59f04df43e496ef8a6175747a0e1d58ab0d66a4f6de3fb2252c5669b74af304e"
  }
 }

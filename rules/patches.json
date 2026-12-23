@@ -1,6 +1,6 @@
 {
  "name": "퀘스트 로그 한섭 패치",
- "revision": "11.0",
+ "revision": "11.1",
  "updated": "2026-12-23",
  "updateUrl": "",
  "originals": {
@@ -22,11 +22,12 @@
  "rules": [
   {
    "id": "npc-appear-flags-u32",
-   "description": "NpcAppear_NT 플래그를 16비트 대신 32비트로 읽음 (Questlog 0.1.62부터 기본 반영)",
+   "description": "NpcAppear_NT 플래그를 16비트 대신 32비트로 읽음 (Questlog 0.1.62부터 기본 반영 — 그 버전부터는 건너뜀)",
    "file": ".output/electron/workers/aion-2/combat.cjs",
    "find": "([\\w$]+=([\\w$]+)\\.vi32\\(\\),[\\w$]+=\\2\\.)u16(\\(\\);return\\{key:[\\w$]+,desc:[\\w$]+\\(\\2\\),state:[\\w$]+\\(\\2\\),abnormals:\\2\\.list\\([\\w$]+\\),moveState:)",
    "replace": "${1}u32${3}",
-   "applied": "[\\w$]+=([\\w$]+)\\.vi32\\(\\),[\\w$]+=\\1\\.u32\\(\\);return\\{key:[\\w$]+,desc:[\\w$]+\\(\\1\\),state:[\\w$]+\\(\\1\\),abnormals:\\1\\.list\\([\\w$]+\\),moveState:"
+   "applied": "[\\w$]+=([\\w$]+)\\.vi32\\(\\),[\\w$]+=\\1\\.u32\\(\\);return\\{key:[\\w$]+,desc:[\\w$]+\\(\\1\\),state:[\\w$]+\\(\\1\\),abnormals:\\1\\.list\\([\\w$]+\\),moveState:",
+   "onlyIf": "[\\w$]+=([\\w$]+)\\.vi32\\(\\),[\\w$]+=\\1\\.u16\\(\\);return\\{key:[\\w$]+,desc:[\\w$]+\\("
   },
   {
    "id": "equip-extra-bool",
